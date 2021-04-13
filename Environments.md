@@ -6,8 +6,8 @@ The implemented snake environment is the classic snake environment as it is know
 
 #### GUI Configurations:
 
-* Grid Size: Sets the size of the environment.
-* Snake Vision: Sets how much of the environment the snake sees, more information below.
+* **Grid Size**: Sets the size of the environment.
+* **Snake Vision**: Sets how much of the environment the snake sees, more information below.
 
 #### State Representation:  
 
