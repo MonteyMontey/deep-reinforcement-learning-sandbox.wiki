@@ -22,6 +22,7 @@ The second part is a binary representation of the state of the cells surrounding
 * Snake eats a piece of food: **+ 10**
 * Snake moves: **- 0.1**
 * Snake dies: **- 1**
+* Snake reaches maximum length: **+ 100**
 
 These rewards have been shown to work relatively well in tests. The purpose of the small penalty at each movement is to encourage the snake to go directly to the food with as few movements as possible without detours.
 
