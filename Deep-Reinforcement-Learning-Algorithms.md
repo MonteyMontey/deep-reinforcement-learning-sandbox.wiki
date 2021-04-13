@@ -1,6 +1,6 @@
-## Double Dueling Deep Q-Learning Network (DDDQN)
+## Dueling Double Deep Q-Learning Network (DDDQN)
 
-(short description)
+The DDDQN algorithm is an improved version of the original [Deep Q-Learning Network](https://arxiv.org/pdf/1312.5602.pdf), the first-ever implemented deep reinforcement learning algorithm, designed to improve performance. It is the original DQN algorithm with two extensions, [Double Deep Q Learning](https://arxiv.org/abs/1509.06461) and [Dueling Deep Q Learning](https://arxiv.org/abs/1511.06581). 
 
 #### Configurations:
 * **Learning Rate** - The learning rate of the neural network.
@@ -15,7 +15,7 @@
 
 ## Deep Deterministic Policy Gradient (DDPG)
 
-(short description)
+Paper: https://arxiv.org/abs/1509.02971
 
 #### Configurations:
 * **Learning Rate (Alpha)** - The learning rate of the actor and target actor network.
@@ -28,7 +28,7 @@
 
 ## Soft Actor-Critic (SAC)
 
-(short description)
+Paper: https://arxiv.org/abs/1801.01290
 
 #### Configurations:
 * **Learning Rate (Alpha)** - The learning rate of the actor and target actor network.
