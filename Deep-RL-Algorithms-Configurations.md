@@ -13,9 +13,7 @@ The DDDQN algorithm is an improved version of the original [Deep Q-Learning Netw
 * **Layer 1 Neurons** - The number of neurons in the first dense layer of the network.
 * **Layer 2 Neurons** - The number of neurons in the second dense layer of the network.
 
-## Deep Deterministic Policy Gradient (DDPG)
-
-Paper: https://arxiv.org/abs/1509.02971
+## Deep Deterministic Policy Gradient ([DDPG](https://arxiv.org/abs/1509.02971))
 
 #### Configurations:
 * **Learning Rate (Alpha)** - The learning rate of the actor and target actor network.
@@ -26,9 +24,7 @@ Paper: https://arxiv.org/abs/1509.02971
 * **Layer 1 Neurons** - The number of neurons in the first dense layer of the network.
 * **Layer 2 Neurons** - The number of neurons in the second dense layer of the network.
 
-## Soft Actor-Critic (SAC)
-
-Paper: https://arxiv.org/abs/1801.01290
+## Soft Actor-Critic ([SAC](https://arxiv.org/abs/1801.01290))
 
 #### Configurations:
 * **Learning Rate (Alpha)** - The learning rate of the actor and target actor network.
