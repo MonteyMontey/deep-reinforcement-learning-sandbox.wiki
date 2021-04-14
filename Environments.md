@@ -1,6 +1,6 @@
 ## Snake
 
-The implemented snake environment is the classic snake environment as it is known. For every food the snake eats, it grows one square larger and when the snake hits either the wall or itself, it dies. The snake can move in any direction, up, right, down, left, but if the opposite action of the last action is predicted, then the last action continues since a 180° turn is an invalid move.
+The implemented Snake environment is the classic Snake game as it is known. For every food the snake eats, it grows one square larger and when the snake hits either the wall or itself, it dies. The snake can move in any direction, up, right, down, left, but if the opposite action of the last action is predicted, then the last action continues since a 180° turn is an invalid move.
 
 ![Snake Env](images/snake.png)
 
@@ -28,7 +28,27 @@ These rewards have been shown to work relatively well in tests. The purpose of t
 
 ## Breakout
 
+The implemented Breakout environment is the classic Breakout game as it is known. The paddle at the bottom can be moved left and right and the goal is to hit as many blocks as possible at the top while keeping the ball in play and preventing it from falling down.
+
 ![Breakout Env](images/breakout.png)
+
+#### GUI Configurations:
+
+* **Paddle Size**: Sets the size of the paddle.
+
+#### State Representation:
+
+The data that the environment exposes and which the RL agent receives is composed of two parts.
+
+The first part is the position of the paddle in the environment in the form of two values between 0 and 1, indicating the x-axis position of the left end of the paddle and the x-axis position of the right end of the paddle.
+
+The second part is the position of the ball in the environment in the form of two values, again between 0 and 1, indicating the x-axis position of the ball and the y-axis position of the ball.
+
+#### Rewards by the environment:
+
+* Ball hits a block at the top: **+ 1**
+* Ball falls down (game over): **- 10**
+
 
 ## Pong
 
