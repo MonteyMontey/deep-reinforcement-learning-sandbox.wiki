@@ -47,7 +47,7 @@ The second part is the position of the ball in the environment in the form of tw
 #### Rewards by the environment:
 
 * Ball hits a block at the top: **+ 1**
-* Ball falls down (game over): **- 10**
+* Ball falls down (Game Over): **- 10**
 
 
 ## Pong
