@@ -7,3 +7,15 @@ When an RL algorithm tries to learn a new environment, it has to deal with the s
 Unlike the implemented SAC and DDPG algorithms, the DDDQN agent uses the epsilon-greedy strategy to randomly trade-off between exploration and exploitation, which is done with a parameter called Epsilon. The Epsilon value indicates the probability that a completely random action will be taken in a given step. It is usually set to 1 when the agent starts learning a new environment, which means that there is a 100% chance of performing a random action as the first action. This Epsilon value is then steadily decreased over time so that the agent moves from first exploring the environment to exploiting it. During training, however, Epsilon should not drop all the way to 0. Otherwise, the agent will never perform an action that it considers less than ideal, and will therefore stop learning and very likely begin overfitting and end up in a suboptimal solution, so there is usually a minimum Epsilon value after which Epsilon will not drop to avoid this scenario.
 
 The problem in the Snake environment, however, is that performing completely random actions can result in instant death, which is not necessarily the case in other environments such as Breakout. In Breakout, if a random action is performed, there is a good chance that the agent can still correct the action and hit the ball after all, but in Snake, a random action can very easily cause the snake to hit the wall or part of itself as only one wrong action is required to do that, and die instantly.
+
+## Sample Efficiency in Environments with Sparse Rewards
+
+sparse rewards Sac more efficient, see snake on large environment | sample efficient (Snake)
+
+## RL-Algorithms Very Sensitive to Reward Magnitude
+
+Another interesting thing that can be observed is how changing the rewards can drastically affect the RL agent's learning. In the Pong environment, as described on the environment page, the RL agent is being rewarded +10 points every time it successfully hits the ball, and it is rewarded -10 points when it misses the ball and loses the round.
+
+With this reward system, the DDPG agent is able to properly learn the relationship between hitting the ball and receiving a positive reward. However, if the rewards are divided by ten, i.e. +1 every time the agent hits the ball and -1 when it misses the ball (there is no way to do this in the GUI yet, so it needs to be changed directly in the code), then it can be observed that the DDPG agent is not able to learn the environment due to action saturation, which results in the agent always predicting the same action and getting stuck.
+
+This is a problem that is common with the DDPG algorithm but can be caused by a variety of reasons, such as parameter settings, network architecture, or, as in this case, a different reward system, and to my knowledge, there is no clear way to solve it when it occurs, and it requires a lot of trial and error to fix, or a very deep mathematical understanding of the underlying math (which I do not have unfortunately).
