@@ -73,5 +73,4 @@ The data that the environment exposes and which the RL agent receives is compose
 #### Rewards by the environment:
 
 * Paddle misses the ball: **- 1**
-
-Otherwise, no rewards are given.
+* Paddle hits the ball: **+ 1**
