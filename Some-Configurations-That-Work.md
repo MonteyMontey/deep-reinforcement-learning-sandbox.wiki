@@ -1,0 +1,1 @@
+Since it can be a bit tricky, depending on the algorithm and environment, to find good configurations that work well and let the RL agent learn properly, this page lists some configurations that have proven themselves in tests during development. 
